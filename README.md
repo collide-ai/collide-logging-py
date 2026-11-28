@@ -1,3 +1,5 @@
+This repository moved to `collide-ai/riggs` at `libs/collide-logging`.
+
 # collide-logging
 
 Python implementation of the [`collide/v1` logging spec](https://github.com/collide-ai/soc2-software-registry/blob/main/docs/logging-spec.md).
